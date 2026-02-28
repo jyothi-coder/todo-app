@@ -1,0 +1,24 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.addbtn{
+  background-color: green;
+  font-size: small;
+}
+.deletebtn{
+  background-color: red;
+  font-size: small;
+  margin-left: 20px;
+}
+
+input{
+  padding:5px;
+  margin:10px
+}
+li{
+   padding:5px;
+}
